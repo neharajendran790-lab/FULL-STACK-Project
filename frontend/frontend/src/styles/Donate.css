@@ -1,0 +1,165 @@
+* {
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+/* FULL SCREEN BASE */
+html, body {
+  width: 100%;
+  height: 100%;
+}
+
+body {
+  background: #f4f6fb;
+}
+
+/* FULL PAGE */
+.page {
+  width: 100vw;
+  min-height: 100vh;
+}
+
+/* HEADER – FULL WIDTH */
+.header {
+  width: 100%;
+  background: linear-gradient(to bottom right, #4e54c8, #8f94fb);
+  color: white;
+
+  padding: 30px;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+/* ALERT */
+.alert {
+  background: #ffe5e5;
+  color: red;
+  padding: 15px;
+  margin: 20px auto;
+  border-radius: 8px;
+  text-align: center;
+  width: 90%;
+}
+
+/* MAIN CONTENT FULL WIDTH */
+.main {
+  display: grid;
+  grid-template-columns: 2.5fr 1.2fr;
+  gap: 400px;
+  padding: 400px;
+}
+
+/* CAMPAIGN SECTION */
+.campaign {
+  background: white;
+  padding: 25px;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+.campaign img {
+  width: 100%;
+  border-radius: 14px;
+  margin-bottom: 15px;
+}
+
+/* GOAL */
+.goal {
+  background: #f1f3ff;
+  text-align: center;
+  padding: 18px;
+  border-radius: 12px;
+  margin-top: 25px;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+/* DONATION PANEL */
+.qr-box {
+  background: white;
+  text-align: center;
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+  height: fit-content;
+}
+
+.qr-box img {
+  width: 240px;
+  margin: 20px 0;
+}
+
+/* DONATE BUTTON */
+.donate-btn {
+  width: 100%;
+  padding: 18px;
+  background: linear-gradient(135deg, #7b2ff7, #f107a3);
+  color: white;
+  border: none;
+  font-size: 20px;
+  border-radius: 12px;
+  cursor: pointer;
+}
+
+/* MODAL */
+.modal-bg {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.7);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+.modal {
+  background: white;
+  width: 95%;
+  max-width: 4500px;
+  padding: 30px;
+  border-radius: 16px;
+  position: relative;
+}
+
+/* AMOUNTS */
+.amounts {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+}
+
+.amounts button {
+  padding: 14px;
+  border-radius: 30px;
+  border: 2px solid #7b2ff7;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+/* INPUT */
+.modal input {
+  width: 100%;
+  padding: 14px;
+  margin-top: 18px;
+}
+
+/* CHECKBOX */
+.checkbox {
+  display: flex;
+  gap: 10px;
+  margin: 1800px 0;
+}
+
+/* MOBILE FULL SCREEN */
+@media (max-width: 900px) {
+  .main {
+    grid-template-columns: 1fr;
+    padding: 20px;
+  }
+
+  .header {
+    font-size: 20px;
+  }
+}

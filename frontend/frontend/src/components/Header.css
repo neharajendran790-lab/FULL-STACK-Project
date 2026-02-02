@@ -1,0 +1,68 @@
+.topbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 60px;
+  background:linear-gradient(to bottom right, #4e54c8, #8f94fb);
+  display: flex;
+  align-items: center;
+  padding: 0 20px;          
+  z-index: 9999;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+/* Logo - LEFT */
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+  color:rgb(248, 235, 248);
+  cursor: pointer;
+}
+
+/* Buttons - RIGHT */
+.nav-buttons {
+  margin-left: auto;       
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+/* Buttons */
+.nav-buttons button {
+  border: none;
+  padding: 8px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+/* Sign In */
+.signin-btn {
+  background: linear-gradient(135deg, #7b2ff7, #f107a3);
+  color:white;
+}
+
+.signin-btn:hover {
+  filter: brightness(1.1);
+}
+
+/* Sign Up */
+.signup-btn {
+  background: linear-gradient(135deg, #7b2ff7, #f107a3);
+  color: white
+}
+
+.signup-btn:hover {
+  filter: brightness(1.1);
+}
+.donor-btn {
+  background: linear-gradient(135deg, #7b2ff7, #f107a3);
+  color:white;
+}
+
+.donor-btn:hover {
+  filter: brightness(1.1);
+}
